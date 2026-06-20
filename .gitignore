@@ -1,0 +1,7 @@
+# Local Claude config — not part of the website
+memory/
+.claude/skills/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
