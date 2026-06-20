@@ -66,7 +66,7 @@ section{scroll-margin-top:80px}
 .nav.scrolled .nav__burger span{background:var(--green)}
 
 /* ===== Hero ===== */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;color:var(--white);overflow:hidden}
+.hero{position:relative;min-height:100vh;display:flex;flex-direction:column;justify-content:center;color:var(--white);overflow:hidden}
 .hero__bg{position:absolute;inset:0;background:#1f3a2e url('img/hero.jpg') center/cover no-repeat;transform:scale(1.05)}
 .hero__overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,33,27,.55)0%,rgba(20,33,27,.35)40%,rgba(20,33,27,.7)100%)}
 .hero__content{position:relative;max-width:var(--maxw);margin:0 auto;padding:0 24px;width:100%}
@@ -199,9 +199,7 @@ section{scroll-margin-top:80px}
 @media(max-width:680px){
   .nav__links{position:fixed;inset:0 0 0 auto;width:74%;max-width:320px;background:var(--white);flex-direction:column;justify-content:center;gap:26px;transform:translateX(100%);transition:transform .3s ease;box-shadow:-10px 0 40px rgba(0,0,0,.15)}
   .nav__links.open{transform:translateX(0)}
-  /* only plain links turn green — keep the "Jetzt buchen" button text white (was invisible) */
-  .nav__links a:not(.btn){color:var(--green)!important;font-size:1.1rem}
-  .nav__links .btn{color:var(--white)!important;font-size:1rem}
+  .nav__links a{color:var(--green)!important;font-size:1.1rem}
   .nav__burger{display:flex;z-index:60}
   .trust{grid-template-columns:repeat(2,1fr);gap:24px 0}
   .form__row{grid-template-columns:1fr}
@@ -210,14 +208,4 @@ section{scroll-margin-top:80px}
   .footer__cols{grid-template-columns:1fr}
   .hero__badges{gap:8px 0;flex-direction:column}
   .hero__badges span:not(:first-child)::before{content:"";margin:0}
-
-  /* --- mobile refinements --- */
-  .hero__br{display:none}                              /* avoid awkward forced line break */
-  .hero h1{font-size:clamp(2.1rem,7vw,2.8rem);max-width:18ch}
-  .hero__cta{flex-direction:column;align-items:stretch}/* full-width, easy-to-tap CTAs */
-  .hero__cta .btn{width:100%}
-  .booking__cal,.booking__form{padding:18px}           /* give the calendar more room */
-  .cal__weekdays,.cal__grid{gap:4px}
-  .cal__cell{font-size:.85rem;border-radius:8px}
-  .cal__legend{gap:12px;font-size:.78rem}
 }
